@@ -84,7 +84,3 @@ Install the following libraries in the **Arduino IDE Library Manager**:
 * `Adafruit ST7735 and ST7789 Library`
 * Built-in `Wire.h` and `SPI.h`
 
-### Flashing & Running
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Terminater254/Closed-loop-Motor-control-bot.git](https://github.com/Terminater254/Closed-loop-Motor-control-bot.git)
