@@ -15,6 +15,7 @@
 ![Circuit Simulation](docs/images/circuit_overview.png)
 
 ### Live TFT Display & MPU6050 Telemetry
+![TFT Live Telemetry](docs/images/tft_live1_hud.png)
 ![TFT Live Telemetry](docs/images/tft_live_hud.png)
 
 *(Replace the image paths above with your uploaded screenshot filenames in the repo.)*
