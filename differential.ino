@@ -494,7 +494,7 @@ void updateStateMachine(){
 
   switch(currentState){
     case MOVING_FORWARD: 
-    if(distance > 0 && distance <= minDistance && targetAngle){
+    if(distance > 0 && distance <= minDistance){
       changeState(STOPPED);
     }
     break;
