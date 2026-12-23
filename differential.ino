@@ -573,6 +573,7 @@ void setup(){
   forceTFT();
 
   calibrateGyroZ();
+  resetGyroZ();
   startTurn(90);
 }
 
