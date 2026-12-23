@@ -27,14 +27,14 @@ Adafruit_ST7735 tft(TFT_CS, TFT_DC, TFT_RST);
 constexpr unsigned long TFT_MS = 300;      // how often the screen refreshes
 
 constexpr uint8_t ROW_CHARS = 21;          // characters that fit across the screen
-constexpr uint8_t LOG_LINES = 8;           // how many log lines are shown
+constexpr uint8_t LOG_LINES = 6;           // how many log lines are shown
 
 // y positions in pixels
 constexpr int Y_TITLE = 0;
 constexpr int Y_STATE = 14;
-constexpr int Y_DATA  = 80;                // data rows are 10 px apart
-constexpr int Y_LINE  = 80;
-constexpr int Y_LOG   = 84;                // log lines are 8 px apart
+constexpr int Y_DATA  = 46;                // data rows are 10 px apart
+constexpr int Y_LINE  = 40;
+constexpr int Y_LOG   = 91;                // log lines are 8 px apart
 
 constexpr uint16_t COLOR_GRAY = 0x8410;
 
@@ -166,7 +166,7 @@ void drawDataRow(uint8_t i, const char* text, uint16_t color){
 
   tft.setTextSize(1);
   tft.setTextColor(color, ST77XX_BLACK);             // text colour + background colour
-  tft.setCursor(0, Y_DATA + i * 15);
+  tft.setCursor(0, Y_DATA + i * 9);
   tft.print(line);
 }
 
