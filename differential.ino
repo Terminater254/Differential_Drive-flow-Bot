@@ -324,18 +324,11 @@ void updateGyroAngle(){
 
   gyroAngleZ += gyroZ_dps * dt;
 
-  Serial.print("AngularZ: ");
-  Serial.println(gyroZ_dps);
-  Serial.print("Time: ");
-  Serial.println(dt);
-  Serial.print("GyroZ: ");
-  Serial.println(gyroAngleZ);
-  prevGyroTime = currentTime;
 }
 //reset gyroscope
 void resetGyroZ(){
   gyroAngleZ = 0.0f;
-  prevGyroTime = micros();
+  prevGyroTime = millis();
 }
 
 //Angle turn
